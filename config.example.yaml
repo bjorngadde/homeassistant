@@ -132,6 +132,11 @@ doorbell:
   ring: binary_sensor.example_doorbell_button
   person: binary_sensor.example_doorbell_person
   light: light.example_entrance
+guest: # optional: a small button on Day opens this screen with one or two QR codes for visitors
+  title: Guests
+  codes: # image: a URL or a data: URI. A Wi-Fi code holds the password, so keep the real one in the card config only
+    - { name: Wi-Fi, text: Scan to join, image: 'data:image/svg+xml,...' }
+    - { name: Guest page, text: Lights and music, image: 'data:image/svg+xml,...' }
 exclude: [light.example_group_without_member_list]
 all_off_exclude: [light.example_printer_chamber_light]
 # Timings keep their defaults unless set here:

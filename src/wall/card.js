@@ -14,6 +14,7 @@ import { roomsView } from './views/rooms.js';
 import { doorView } from './views/door.js';
 import { nightView } from './views/night.js';
 import { alarmView } from './views/alarm.js';
+import { guestView } from './views/guest.js';
 
 export class HouseWallCard extends HTMLElement {
   constructor() {
@@ -359,7 +360,7 @@ export class HouseWallCard extends HTMLElement {
       const idle = Date.now() - this._lastTouch;
       if (this._mode === 'door' && Date.now() - this._doorAt > 10 * 60 * 1000) this._setMode(this._restMode());
       else if (
-        (this._mode === 'leave' || this._mode === 'weather' || this._mode === 'rooms') &&
+        (this._mode === 'leave' || this._mode === 'weather' || this._mode === 'rooms' || this._mode === 'guest') &&
         idle > (this._config.leave_idle || 90) * 1000
       )
         this._setMode('day');
@@ -442,6 +443,7 @@ export class HouseWallCard extends HTMLElement {
     else if (a === 'leave') this._setMode('leave');
     else if (a === 'wx') this._setMode('weather');
     else if (a === 'rooms') this._setMode('rooms');
+    else if (a === 'guest') this._setMode('guest');
     else if (a === 'day') this._setMode('day');
     else if (a === 'tile') this._toggleEntity(c.tiles[+v].entity, +v, this._tileLeaves(c.tiles[+v]));
     else if (a === 'area') this._toggleArea(v);
@@ -487,14 +489,26 @@ export class HouseWallCard extends HTMLElement {
           ? this._weatherView()
           : m === 'rooms'
             ? this._roomsView()
-            : m === 'door'
-              ? this._doorView()
-              : m === 'night'
-                ? this._nightView()
-                : this._dayView();
+            : m === 'guest'
+              ? this._guestView()
+              : m === 'door'
+                ? this._doorView()
+                : m === 'night'
+                  ? this._nightView()
+                  : this._dayView();
     if (m === 'door') this._startCam();
   }
 }
 
 // the modes: one object of methods per file, see views/
-Object.assign(HouseWallCard.prototype, dayView, weatherView, leaveView, roomsView, doorView, nightView, alarmView);
+Object.assign(
+  HouseWallCard.prototype,
+  dayView,
+  weatherView,
+  leaveView,
+  roomsView,
+  doorView,
+  nightView,
+  alarmView,
+  guestView,
+);

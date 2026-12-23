@@ -2,6 +2,7 @@
 import type { alarmView } from './views/alarm.js';
 import type { dayView } from './views/day.js';
 import type { doorView } from './views/door.js';
+import type { guestView } from './views/guest.js';
 import type { leaveView } from './views/leave.js';
 import type { nightView } from './views/night.js';
 import type { roomsView } from './views/rooms.js';
@@ -13,7 +14,8 @@ type Views = typeof dayView &
   typeof roomsView &
   typeof doorView &
   typeof nightView &
-  typeof alarmView;
+  typeof alarmView &
+  typeof guestView;
 
 declare module './card.js' {
   interface HouseWallCard extends Views {

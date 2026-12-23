@@ -14,6 +14,7 @@ button{all:unset;cursor:pointer;box-sizing:border-box;-webkit-tap-highlight-colo
 .date{font-size:15px;font-weight:600;color:var(--mut);margin-top:6px}
 .wx{display:flex;align-items:center;gap:10px;padding-top:4px}
 .wxt{display:flex;flex-direction:column;align-items:flex-end}
+.gbtn{width:46px;height:46px;margin:6px auto 0;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--mut);display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .temp{font-size:34px;font-weight:700;line-height:1}
 .hint{font-size:13px;font-weight:700;color:var(--blue);margin-top:2px;white-space:nowrap}
 .head{font-size:17px;font-weight:600;line-height:1.27;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -107,6 +108,11 @@ button{all:unset;cursor:pointer;box-sizing:border-box;-webkit-tap-highlight-colo
 .pb{width:14px;height:24px;display:flex;align-items:flex-end;background:rgba(143,184,255,0.08);border-radius:3px;overflow:hidden}
 .pb i{display:block;width:100%;background:var(--blue)}
 .hr .mm{font-size:11px;color:var(--blue);min-height:13px}
+.qrs{display:flex;justify-content:center;gap:12px}
+.qr{flex:0 1 216px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px 8px 14px;text-align:center}
+.qr img{display:block;width:100%;aspect-ratio:1;border-radius:12px;background:rgb(255,255,255);image-rendering:pixelated}
+.qn{font-size:19px;font-weight:800;margin-top:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qt{font-size:14px;line-height:1.3;color:var(--mut);margin-top:3px}
 .days{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .dayr{display:flex;align-items:center;gap:12px;height:46px;padding:0 14px;border-top:1px solid var(--line);color:var(--mut)}.dayr:first-child{border-top:0}
 .dayr .dn{width:86px;font-size:15px;font-weight:700;color:var(--fg)}

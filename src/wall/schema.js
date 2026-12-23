@@ -25,6 +25,7 @@ export const WALL_SCHEMA = {
   doorbell: { camera: S, ring: S, person: S, light: S, close_after: N },
   night: { ...WINDOW, idle: N },
   leave_idle: N,
+  guest: { title: S, codes: [{ name: S, text: S, image: S }] },
   exclude: [S],
   all_off_exclude: [S],
 };

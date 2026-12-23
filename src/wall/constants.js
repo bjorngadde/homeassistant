@@ -27,6 +27,9 @@ export const WALL_DEFAULTS = {
   doorbell: { camera: '', ring: '', person: '', light: '', close_after: 120 },
   night: { from: '22:30', to: '06:00', idle: 60 },
   leave_idle: 90,
+  // QR codes for visitors, on a screen of their own behind a small button on Day (no codes: no button).
+  // [{ name, text, image }], at most two; image is a URL or a data: URI. A Wi-Fi code holds the password.
+  guest: { title: 'Guests', codes: [] },
   // light groups without a member list (ZHA groups): never counted as single lights
   exclude: [],
   // left alone by "Turn off all lights"

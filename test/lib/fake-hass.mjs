@@ -268,7 +268,7 @@ export function scenarios(fixture) {
 /** Every screen of a card, as [name, show(el)] pairs; show() switches the rendered card element to that screen. */
 export function screensOf(card, hass) {
   if (card === 'wall') {
-    return ['day', 'weather', 'leave', 'rooms', 'door', 'night'].map((mode) => [
+    return ['day', 'weather', 'leave', 'rooms', 'guest', 'door', 'night'].map((mode) => [
       mode,
       (el) => {
         el._mode = mode;

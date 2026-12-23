@@ -14,6 +14,7 @@ export const ICON = {
   monitor: ['M5 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z', 'M8 20h8', 'M12 16v4'],
   stairs: ['M4 20h4v-4h4v-4h4V8h4'],
   grid: ['M4 4h6v6H4z', 'M14 4h6v6h-6z', 'M4 14h6v6H4z', 'M14 14h6v6h-6z'],
+  qr: ['M3 3h7v7H3z', 'M14 3h7v7h-7z', 'M3 14h7v7H3z', 'M14 14h3v3h-3z', 'M21 14v.01', 'M21 18v3h-3', 'M14 21v.01'],
   leave: ['M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h8', 'M10 12h11', 'M18 9l3 3-3 3'],
   check: ['M5 12l5 5L20 7'],
   warn: ['M12 7v6', 'M12 17h.01'],

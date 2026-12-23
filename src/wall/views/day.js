@@ -186,6 +186,7 @@ export const dayView = {
     return `<div class="pane">
       <div class="top">
         <div><div class="clock" data-clock>${W.hhmm(now)}</div><div class="date">${W.esc(this._dateText(now))}</div></div>
+        ${this._guestButton()}
         <button class="wx" data-a="wx">${W.svg(icon, 44, 'rgb(154,166,188)', 1.6)}<div class="wxt"><div class="temp">${this._outTemp()}</div><div class="hint">${W.esc(this._rainHint())}</div></div></button>
       </div>
       ${mid}
